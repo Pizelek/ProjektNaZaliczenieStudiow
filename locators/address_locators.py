@@ -1,0 +1,27 @@
+class AddressLocators:
+    HEADER_BILLING_ADDRESS = '//*[@class="woocommerce-MyAccount-content"]/div/form/h2'
+    PARAGRAPH_MY_ADDRESS = '//*[@class="woocommerce-MyAccount-content"]/div/p'
+    LINK_EDIT_MY_BILLING_ADDRESS = 'a[href="https://fakestore.testelka.pl/moje-konto/edytuj-adres/rozliczeniowy/"]'
+    LINK_EDIT_MY_SHIP_ADDRESS = 'a[href="https://fakestore.testelka.pl/moje-konto/edytuj-adres/przesylki/"]'
+
+    INPUT_BILLING_EMAIL = 'input#billing_email'
+    INPUT_BILLING_FIRST_NAME = 'input#billing_first_name'
+    INPUT_BILLING_LAST_NAME = 'input#billing_last_name'
+    BUTTON_BILLING_COUNTRY_ARROW = 'span.select2-selection__arrow'
+    INPUT_BILLING_COUNTRY = 'input.select2-search__field'
+    INPUT_BILLING_STREET = 'input#billing_address_1'
+    INPUT_BILLING_POSTCODE = 'input#billing_postcode'
+    INPUT_BILLING_CITY = 'input#billing_city'
+    INPUT_BILLING_PHONE = 'input#billing_phone'
+
+    INPUT_SHIPPING_FIRST_NAME = 'input#shipping_first_name'
+    INPUT_SHIPPING_LAST_NAME = 'input#shipping_last_name'
+    BUTTON_SHIPPING_COUNTRY_ARROW = 'span.select2-selection__arrow'
+    INPUT_SHIPPING_COUNTRY = 'input.select2-search__field'
+    INPUT_SHIPPING_STREET = 'input#shipping_address_1'
+    INPUT_SHIPPING_POSTCODE = 'input#shipping_postcode'
+    INPUT_SHIPPING_CITY = 'input#shipping_city'
+
+    BUTTON_SAVE_ADDRESS = 'button[name="save_address"]'
+    SUCCESS_MESSAGE_CONTAINER = 'div.woocommerce-message'
+    ERROR_MESSAGE_CONTAINER = 'ul.woocommerce-error'

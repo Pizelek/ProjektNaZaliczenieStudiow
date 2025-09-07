@@ -1,0 +1,10 @@
+class AccountDetailsLocators:
+    ACCOUNT_DETAILS_HEADER = 'h1[class="entry-title"]'
+    INPUT_DETAILS_FIRST_NAME = 'input#account_first_name'
+    INPUT_DETAILS_LAST_NAME = 'input#account_last_name'
+    INPUT_DETAILS_PASSWORD_CURRENT = 'input#password_current'
+    INPUT_DETAILS_PASSWORD_NEW = 'input#password_1'
+    INPUT_DETAILS_PASSWORD_CONFIRM = 'input#password_2'
+    BUTTON_SAVE_CHANGES = 'button[name="save_account_details"]'
+    ERROR_MESSAGE_CONTAINER = 'ul.woocommerce-error'
+    SUCCESS_MESSAGE_CONTAINER = 'div.woocommerce-message'
